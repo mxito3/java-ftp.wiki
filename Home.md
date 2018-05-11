@@ -23,7 +23,7 @@
                1. 客户端命令行输入get filename(filename必须是list下有的文件，可以在服务端所在的文件夹新建个hello.txt再测试)
                eg:  get hello.txt
                 成功后去检查客户端所在文件夹下有没多了一个hello.txt的文件
-           c. 上传
+            c. 上传
                  1.客户端命令行输入put filename(filename必须是客户端所在文件夹下有的文件，个helloserver.txt再测试)
                eg:  put helloserver.txt
                 成功后去检查服务端所在文件夹下有没多了一个helloserver.txt的文件

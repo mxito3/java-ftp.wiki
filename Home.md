@@ -22,18 +22,18 @@
                *客户端命令行输入list回车就好了
            * 下载
               *客户端命令行输入get filename(filename必须是list下有的文件，可以在服务端所在的文件夹新建个hello.txt再测试)
-                       * eg:  get hello.txt
-                       * 成功后去检查客户端所在文件夹下有没多了一个hello.txt的文件
+                       1. eg:  get hello.txt
+                       2. 成功后去检查客户端所在文件夹下有没多了一个hello.txt的文件
            * 上传
                  客户端命令行输入put filename(filename必须是客户端所在文件夹下有的文件，个helloserver.txt再测试)
-                        * eg:  put helloserver.txt
-                        * 成功后去检查服务端所在文件夹下有没多了一个helloserver.txt的文件
+                        1. eg:  put helloserver.txt
+                        2. 成功后去检查服务端所在文件夹下有没多了一个helloserver.txt的文件
             
            * 退出
-                   *客户端输入exit
+                   1. 客户端输入exit
             # 为了更好的效果可以在虚拟机运行客户端，或者在同一局域网下的电脑运行（室友的应该就可以）
             # 需要安装java运行环境
-            # 后期你要修改，所以建议装一个eclips
+            # 后期你要修改，所以建议装一个eclipse
             # 我写了一些比较关键的东西，你可以看看。（很多还没写）
                     https://github.com/mxito3/java-ftp/issues
             # 学java

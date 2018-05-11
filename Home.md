@@ -7,8 +7,8 @@
      1. 解压文件
            解压可以看到有两个文件一个叫叫server.jar，另一个叫client.jar。
      2. 运行服务器（linux/windows都可以）
-            * 切换到到.jar文件所在目录(用cd)
-            * java -jar server.jar即可
+            1. 切换到到.jar文件所在目录(用cd)
+            2. java -jar server.jar即可
      3. 运行客户端（建议解压后把server.jar和client.jar放在不同的文件夹，这样上传或者下载的时候很容易看得到效果）
             * 找到运行server.jar的局域网ip
                windows:cmd输入ipconfig,找到你所连接的网的ip就可以（192开头）
